@@ -1,2 +1,2 @@
 # ADS
-The backend of the ADS(adaptive decider system)
+ADS(adaptive data sorter)
